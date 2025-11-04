@@ -1,0 +1,75 @@
+h1{
+    text-align: center;
+    color: crimson;
+}
+
+h2{
+    font-size: 40px;
+}
+
+#heading1{
+    font-size: 40px;
+    background-color: black;
+    color: beige;
+    text-align: center;
+}
+
+.paragraph{
+    font-weight: bold;
+    font-style: italic;
+}
+
+#vip{
+    background-color: burlywood;
+    display: flex;
+    padding: 40px;
+    margin: 30px;
+    border-radius: 20px;
+}
+
+#vip:hover{
+    background-color: rgb(53, 28, 66);
+}
+
+#vip img{
+    margin-right: 30px;
+}
+
+#surprises{
+    display: flex;
+}
+
+#surprises img{
+    margin-right: 30px;
+    margin-left: 30px;
+    border-radius: 20px;
+    background-color: aqua;
+}
+
+button{
+    border-radius: 20px;
+}
+
+.cars{
+    background-color: cadetblue;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#ride{
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+#ride ul{
+    list-style: disc;
+    text-align: left;
+    margin: 10px 0 0 20px;
+    padding: 0;
+}

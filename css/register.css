@@ -1,0 +1,48 @@
+form{
+    background-image: url('../assets/background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 50%;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 12px rebeccapurple;
+    color: white;
+}
+
+legend{
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 0 0 25px rgba(165, 25, 53, 0.795);
+}
+
+input[type=text], input[type=email], input[type=password], input[type=date],
+ input[type=datetime-local], input[type=tel]{
+    width: 100%;
+    height: 20px;
+    border-radius: 30px;
+    border: none;
+    padding-left: 10px;
+    margin-top: 10px;
+ }
+
+ button{
+    font-size: 20px;
+    font-weight: bolder;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 20px;
+    /*width: 100%;*/
+    background: linear-gradient(black,purple,black);
+    cursor: pointer;
+    display: block;
+    margin: auto;
+    
+ }
+
+ button:hover{
+    background: linear-gradient(rgb(63, 23, 23),rgb(126, 72, 126),black);
+ }

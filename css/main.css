@@ -1,0 +1,25 @@
+h1{
+    color: darkred;
+    font-size: 50px;
+    text-shadow: 4px 4px 8px dimgrey;
+}
+
+button{
+    background-color: darkred;
+    color: ghostwhite;
+    width: 120px;
+    padding: 20px;
+    margin-left: 10px;
+    border-radius: 10px;
+}
+
+button:hover{
+    background-color: ghostwhite;
+    color: darkred;
+}
+
+
+img{
+    width: 300px;
+    height: 200px;
+}
